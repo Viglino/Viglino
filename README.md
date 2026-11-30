@@ -57,6 +57,7 @@ They can be easily included in a project using the font or svg images.
 
 <img src="https://viglino.github.io/MapChallenge2023/assets/banner.jpg" width="500" />
 
+* [#30DayMapChallenge 2025](https://viglino.github.io/MapChallenge2026/)
 * [#30DayMapChallenge 2025](https://viglino.github.io/MapChallenge2025/)
 * [#30DayMapChallenge 2024](https://viglino.github.io/MapChallenge2024/)
 * [#30DayMapChallenge 2023](https://viglino.github.io/MapChallenge2023/)
